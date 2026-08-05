@@ -1,0 +1,41 @@
+# Python 编译产物
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# PyInstaller 构建产物
+dist/
+build/
+*.spec.bak
+
+# 运行时数据缓存
+offline_data/
+
+# WorkBuddy 本地数据
+.workbuddy/
+
+# 打包的 Skill zip
+chan-signal.zip
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志
+*.log
